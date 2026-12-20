@@ -720,5 +720,13 @@
     "category": "문법과 뉘앙스",
     "ko": "네가 괜찮다면 나도 괜찮아.",
     "en": "I'm fine with it as long as you are."
+  },
+  {
+    "id": 113,
+    "category": "일상 회화",
+    "ko": "우연히 쇼츠 하나를 봤는데, 영어로 말할 땐 완벽하지 않아도 일단 뭐라도 말해야 한다는 걸 깨달았어.",
+    "en": "I stumbled across a YouTube Short and realized that when it comes to speaking English, you just have to say something, even if it’s not perfect.",
+    "alternative": "When you’re speaking English, just get the words out.",
+    "note": "stumble across = 우연히 발견하다. just say something은 ‘일단 뭐라도 말하다’, get the words out은 ‘말을 입 밖으로 꺼내다’에 가까워요."
   }
 ]
