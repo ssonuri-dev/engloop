@@ -1,0 +1,724 @@
+[
+  {
+    "id": 1,
+    "category": "육아 영어",
+    "ko": "그거 엄마한테 건네줄래?",
+    "en": "Can you hand me that?",
+    "situation": "아이가 손에 물건을 들고 있어요.",
+    "alternative": "Can you hand that to Mommy?",
+    "note": "hand는 손으로 직접 건넬 때 써요."
+  },
+  {
+    "id": 2,
+    "category": "육아 영어",
+    "ko": "이리 와.",
+    "en": "Come here!"
+  },
+  {
+    "id": 3,
+    "category": "육아 영어",
+    "ko": "머리 말리자.",
+    "en": "Let's dry your hair."
+  },
+  {
+    "id": 4,
+    "category": "육아 영어",
+    "ko": "옷 입자.",
+    "en": "Let's get dressed."
+  },
+  {
+    "id": 5,
+    "category": "육아 영어",
+    "ko": "로션 바르자.",
+    "en": "Let's put on some lotion."
+  },
+  {
+    "id": 6,
+    "category": "육아 영어",
+    "ko": "팔 뻗어 봐.",
+    "en": "Arms out!"
+  },
+  {
+    "id": 7,
+    "category": "육아 영어",
+    "ko": "잠옷 입자.",
+    "en": "Let's put on your pajamas."
+  },
+  {
+    "id": 8,
+    "category": "육아 영어",
+    "ko": "잠옷으로 갈아입자.",
+    "en": "Let's change into your pajamas."
+  },
+  {
+    "id": 9,
+    "category": "육아 영어",
+    "ko": "여기로 다리 넣어 봐.",
+    "en": "Put your leg through here."
+  },
+  {
+    "id": 10,
+    "category": "육아 영어",
+    "ko": "한쪽 다리 넣고 이제 반대쪽.",
+    "en": "One leg in, now the other."
+  },
+  {
+    "id": 11,
+    "category": "육아 영어",
+    "ko": "바지 올려.",
+    "en": "Pull up your pants.",
+    "situation": "",
+    "alternative": "Pull your pants up.",
+    "note": "대명사를 쓰면 Pull them up."
+  },
+  {
+    "id": 12,
+    "category": "육아 영어",
+    "ko": "바지 내리자.",
+    "en": "Let's pull your pants down."
+  },
+  {
+    "id": 13,
+    "category": "육아 영어",
+    "ko": "양말 벗자.",
+    "en": "Let's take off your socks.",
+    "situation": "",
+    "alternative": "Let's take your socks off."
+  },
+  {
+    "id": 14,
+    "category": "육아 영어",
+    "ko": "겉옷 걸어 놓자.",
+    "en": "Let's hang up your jacket."
+  },
+  {
+    "id": 15,
+    "category": "육아 영어",
+    "ko": "쉬했어?",
+    "en": "Did you pee?"
+  },
+  {
+    "id": 16,
+    "category": "육아 영어",
+    "ko": "쉬 마려워?",
+    "en": "Do you need to pee?"
+  },
+  {
+    "id": 17,
+    "category": "육아 영어",
+    "ko": "쉬하러 가자.",
+    "en": "Let's go pee."
+  },
+  {
+    "id": 18,
+    "category": "육아 영어",
+    "ko": "나 똥 쌌어!",
+    "en": "I pooped!"
+  },
+  {
+    "id": 19,
+    "category": "육아 영어",
+    "ko": "이제 좀 시원하다!",
+    "en": "I feel so much better now!"
+  },
+  {
+    "id": 20,
+    "category": "육아 영어",
+    "ko": "안방으로 가.",
+    "en": "Go to our room.",
+    "situation": "",
+    "alternative": "Go to Mommy and Daddy's room."
+  },
+  {
+    "id": 21,
+    "category": "육아 영어",
+    "ko": "그거 엄마한테 줘.",
+    "en": "Give it to Mommy."
+  },
+  {
+    "id": 22,
+    "category": "육아 영어",
+    "ko": "가위 엄마한테 줘.",
+    "en": "Give me the scissors."
+  },
+  {
+    "id": 23,
+    "category": "육아 영어",
+    "ko": "사탕 꺼내서 여기 올려놔.",
+    "en": "Take the candy out and put it here."
+  },
+  {
+    "id": 24,
+    "category": "육아 영어",
+    "ko": "자, 이제 가 봐!",
+    "en": "Off you go!"
+  },
+  {
+    "id": 25,
+    "category": "육아 영어",
+    "ko": "같이 TV 볼까?",
+    "en": "Wanna watch TV together?",
+    "situation": "",
+    "alternative": "Shall we watch TV together?"
+  },
+  {
+    "id": 26,
+    "category": "육아 영어",
+    "ko": "이 게임 같이 할래?",
+    "en": "Wanna play this game with me?"
+  },
+  {
+    "id": 27,
+    "category": "육아 영어",
+    "ko": "같이 할래?",
+    "en": "Wanna join in?"
+  },
+  {
+    "id": 28,
+    "category": "육아 영어",
+    "ko": "무슨 노래?",
+    "en": "What song?",
+    "situation": "듣고 싶은 노래를 자유롭게 골라요."
+  },
+  {
+    "id": 29,
+    "category": "육아 영어",
+    "ko": "어떤 노래로 할래?",
+    "en": "Which song do you want?",
+    "situation": "목록에서 하나를 골라요."
+  },
+  {
+    "id": 30,
+    "category": "육아 영어",
+    "ko": "짧은 문장만 영어로 말해 볼까?",
+    "en": "How about we just use short sentences in English?"
+  },
+  {
+    "id": 31,
+    "category": "육아 영어",
+    "ko": "모르는 단어가 나오면 설명해 줄게.",
+    "en": "Whenever you hear a word you don't know, I'll explain it to you."
+  },
+  {
+    "id": 32,
+    "category": "육아 영어",
+    "ko": "영어 그렇게 어렵지 않아.",
+    "en": "English isn't that hard."
+  },
+  {
+    "id": 33,
+    "category": "육아 영어",
+    "ko": "맛있어?",
+    "en": "Is it yummy?",
+    "situation": "",
+    "alternative": "Is it good?"
+  },
+  {
+    "id": 34,
+    "category": "육아 영어",
+    "ko": "필통을 떨어뜨려서 다 쏟아졌어.",
+    "en": "I dropped my pencil case, and everything fell out."
+  },
+  {
+    "id": 35,
+    "category": "육아 영어",
+    "ko": "괜찮아.",
+    "en": "That's okay."
+  },
+  {
+    "id": 36,
+    "category": "육아 영어",
+    "ko": "다시 넣으면 돼.",
+    "en": "We can put everything back."
+  },
+  {
+    "id": 37,
+    "category": "육아 영어",
+    "ko": "별거 아니야.",
+    "en": "It's no big deal."
+  },
+  {
+    "id": 38,
+    "category": "육아 영어",
+    "ko": "해냈네!",
+    "en": "You did it!"
+  },
+  {
+    "id": 39,
+    "category": "육아 영어",
+    "ko": "다시 도전했네!",
+    "en": "You tried again!"
+  },
+  {
+    "id": 40,
+    "category": "일상 회화",
+    "ko": "나 먼저 가 있을게.",
+    "en": "I'll go ahead."
+  },
+  {
+    "id": 41,
+    "category": "일상 회화",
+    "ko": "이미 주차장에 있어.",
+    "en": "I'm already in the parking lot."
+  },
+  {
+    "id": 42,
+    "category": "일상 회화",
+    "ko": "어때?",
+    "en": "What do you think?"
+  },
+  {
+    "id": 43,
+    "category": "일상 회화",
+    "ko": "이건 어때?",
+    "en": "How about this one?"
+  },
+  {
+    "id": 44,
+    "category": "일상 회화",
+    "ko": "쓰레기통에 버려야겠다.",
+    "en": "I should throw it in the trash."
+  },
+  {
+    "id": 45,
+    "category": "일상 회화",
+    "ko": "겉옷 걸어 놨어.",
+    "en": "I hung up my jacket."
+  },
+  {
+    "id": 46,
+    "category": "일상 회화",
+    "ko": "맛이 어때?",
+    "en": "How does it taste?"
+  },
+  {
+    "id": 47,
+    "category": "일상 회화",
+    "ko": "나는 별로 맛이 없어.",
+    "en": "I don't really like it.",
+    "situation": "",
+    "alternative": "",
+    "note": "It isn't tasty for me보다 자연스러워요."
+  },
+  {
+    "id": 48,
+    "category": "일상 회화",
+    "ko": "내 취향은 아니야.",
+    "en": "It's not really my thing."
+  },
+  {
+    "id": 49,
+    "category": "일상 회화",
+    "ko": "내 입맛에는 안 맞아.",
+    "en": "It's not really to my taste."
+  },
+  {
+    "id": 50,
+    "category": "일상 회화",
+    "ko": "아이리시 커피 먹어 본 적 있어?",
+    "en": "Have you ever tried Irish coffee?"
+  },
+  {
+    "id": 51,
+    "category": "일상 회화",
+    "ko": "그거에 관심 있어.",
+    "en": "I'm interested in it."
+  },
+  {
+    "id": 52,
+    "category": "일상 회화",
+    "ko": "가족과 시간을 보내고 싶어.",
+    "en": "I want to spend time with my family."
+  },
+  {
+    "id": 53,
+    "category": "일상 회화",
+    "ko": "난 생각보다 많은 걸 할 수 있어.",
+    "en": "I can do more than I think."
+  },
+  {
+    "id": 54,
+    "category": "일상 회화",
+    "ko": "출근 준비 중이야.",
+    "en": "I'm getting ready for work."
+  },
+  {
+    "id": 55,
+    "category": "일상 회화",
+    "ko": "딸의 학교생활을 고려해서 이사를 보류했어.",
+    "en": "I was thinking of moving, but considering my daughter's schooling, I decided to put it on hold."
+  },
+  {
+    "id": 56,
+    "category": "직장 영어",
+    "ko": "오늘 야근해야 할 것 같아.",
+    "en": "I think I'll have to work late today."
+  },
+  {
+    "id": 57,
+    "category": "직장 영어",
+    "ko": "어제 야근했어.",
+    "en": "I worked late yesterday."
+  },
+  {
+    "id": 58,
+    "category": "직장 영어",
+    "ko": "나 먼저 갈게.",
+    "en": "I'm heading out.",
+    "situation": "동료에게 퇴근 인사를 해요."
+  },
+  {
+    "id": 59,
+    "category": "직장 영어",
+    "ko": "내 경험에 따르면",
+    "en": "Based on my experience,",
+    "situation": "",
+    "alternative": "Based on my personal experience,"
+  },
+  {
+    "id": 60,
+    "category": "직장 영어",
+    "ko": "일과 삶의 균형을 유지하다",
+    "en": "Maintain a good work-life balance"
+  },
+  {
+    "id": 61,
+    "category": "직장 영어",
+    "ko": "퇴사를 고민했지만 요즘 경제 상황을 보고 보류했어.",
+    "en": "I was thinking of quitting my job, but with the economy the way it is, I decided to put that idea on hold.",
+    "situation": "",
+    "alternative": "",
+    "note": "put on hold는 잠시 보류한다는 뜻이에요."
+  },
+  {
+    "id": 62,
+    "category": "직장 영어",
+    "ko": "그 계획을 일단 보류했어.",
+    "en": "I put the plan on hold."
+  },
+  {
+    "id": 63,
+    "category": "수업 상담",
+    "ko": "딸과 그 얘기를 해 봤어요.",
+    "en": "I talked to my daughter about it."
+  },
+  {
+    "id": 64,
+    "category": "수업 상담",
+    "ko": "지난 일요일 오픈 플레이가 정말 즐거웠대요.",
+    "en": "She said she really enjoyed Open Play last Sunday."
+  },
+  {
+    "id": 65,
+    "category": "수업 상담",
+    "ko": "특히 그 여자아이와 노는 걸 좋아했어요.",
+    "en": "She especially enjoyed playing with that girl."
+  },
+  {
+    "id": 66,
+    "category": "수업 상담",
+    "ko": "크레딧을 구매하고 싶어요.",
+    "en": "I'd like to buy some credits."
+  },
+  {
+    "id": 67,
+    "category": "수업 상담",
+    "ko": "크레딧 구매를 고민하고 있어요.",
+    "en": "I'm considering buying some credits."
+  },
+  {
+    "id": 68,
+    "category": "수업 상담",
+    "ko": "앞으로 어떻게 영어를 배우면 좋을지 상담하고 싶어요.",
+    "en": "I'd like to discuss the best way for her to continue learning English."
+  },
+  {
+    "id": 69,
+    "category": "수업 상담",
+    "ko": "다른 추천 사항이 있을까요?",
+    "en": "Do you have any other suggestions?"
+  },
+  {
+    "id": 70,
+    "category": "수업 상담",
+    "ko": "그 수업이 개설되면 알려주세요.",
+    "en": "If that class becomes available, please let me know."
+  },
+  {
+    "id": 71,
+    "category": "수업 상담",
+    "ko": "아이가 영어에 흥미가 없는 게 가장 큰 고민이에요.",
+    "en": "My biggest concern is that she isn't interested in English."
+  },
+  {
+    "id": 72,
+    "category": "수업 상담",
+    "ko": "토요일 몰입 수업 전에 오픈 플레이에 몇 번 더 가는 게 좋을까요?",
+    "en": "Do you think it would be better for her to attend a few more Open Play sessions before joining the Saturday immersion class?"
+  },
+  {
+    "id": 73,
+    "category": "수업 상담",
+    "ko": "친절한 피드백 감사합니다.",
+    "en": "Thanks for your kind feedback.",
+    "situation": "",
+    "alternative": "Thank you for your kind comments.",
+    "note": "명사 comments를 꾸밀 때는 형용사 kind를 써요."
+  },
+  {
+    "id": 74,
+    "category": "수업 상담",
+    "ko": "기억해 두고 딸과 그 단어들을 복습할게요.",
+    "en": "I'll keep that in mind and review those words with my daughter."
+  },
+  {
+    "id": 75,
+    "category": "수업 상담",
+    "ko": "딸과 이 단어들을 연습할 거예요.",
+    "en": "I'm going to practice these words with my daughter.",
+    "situation": "",
+    "alternative": "I'm gonna practice these words with my daughter.",
+    "note": "gonna 뒤에는 동사원형이 와요."
+  },
+  {
+    "id": 76,
+    "category": "수업 상담",
+    "ko": "아이가 망설인다면",
+    "en": "If she's hesitant,"
+  },
+  {
+    "id": 77,
+    "category": "수업 상담",
+    "ko": "언제든 참여해도 돼요.",
+    "en": "She's welcome to join."
+  },
+  {
+    "id": 78,
+    "category": "수업 상담",
+    "ko": "좀 더 오래 있어도 돼요.",
+    "en": "She can stay longer."
+  },
+  {
+    "id": 79,
+    "category": "수업 상담",
+    "ko": "좀 더 개별적으로",
+    "en": "On a more individual basis"
+  },
+  {
+    "id": 80,
+    "category": "수업 상담",
+    "ko": "입문 기초 수업",
+    "en": "Introductory foundation classes"
+  },
+  {
+    "id": 81,
+    "category": "수업 상담",
+    "ko": "좀 더 여유로울 거예요.",
+    "en": "It'll be less hectic."
+  },
+  {
+    "id": 82,
+    "category": "수업 상담",
+    "ko": "더 자신감을 느끼다",
+    "en": "Feel more confident"
+  },
+  {
+    "id": 83,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 입어.",
+    "en": "Put it on."
+  },
+  {
+    "id": 84,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 벗어.",
+    "en": "Take it off."
+  },
+  {
+    "id": 85,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 주워.",
+    "en": "Pick it up."
+  },
+  {
+    "id": 86,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 내려놔.",
+    "en": "Put it down."
+  },
+  {
+    "id": 87,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 켜.",
+    "en": "Turn it on."
+  },
+  {
+    "id": 88,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 꺼.",
+    "en": "Turn it off."
+  },
+  {
+    "id": 89,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 치워.",
+    "en": "Clean it up."
+  },
+  {
+    "id": 90,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 버려.",
+    "en": "Throw it away."
+  },
+  {
+    "id": 91,
+    "category": "문법과 뉘앙스",
+    "ko": "그 아이를 돌봐 줘.",
+    "en": "Look after her.",
+    "situation": "",
+    "alternative": "",
+    "note": "look after는 분리하지 않아요."
+  },
+  {
+    "id": 92,
+    "category": "문법과 뉘앙스",
+    "ko": "그거 여기로 가져와.",
+    "en": "Bring it here."
+  },
+  {
+    "id": 93,
+    "category": "문법과 뉘앙스",
+    "ko": "아빠한테 가져다줘.",
+    "en": "Take it to Daddy."
+  },
+  {
+    "id": 94,
+    "category": "문법과 뉘앙스",
+    "ko": "엄마한테 책 가져와.",
+    "en": "Bring me your book."
+  },
+  {
+    "id": 95,
+    "category": "문법과 뉘앙스",
+    "ko": "이거 네 방으로 가져가.",
+    "en": "Take this to your room."
+  },
+  {
+    "id": 96,
+    "category": "문법과 뉘앙스",
+    "ko": "영어로 말하는 게 어려워.",
+    "en": "I have trouble speaking English.",
+    "situation": "",
+    "alternative": "",
+    "note": "have trouble 뒤에는 동명사가 와요."
+  },
+  {
+    "id": 97,
+    "category": "문법과 뉘앙스",
+    "ko": "잠드는 게 어려워.",
+    "en": "I have trouble falling asleep."
+  },
+  {
+    "id": 98,
+    "category": "문법과 뉘앙스",
+    "ko": "회사에서 곤란한 일이 생겼어.",
+    "en": "I got into trouble at work."
+  },
+  {
+    "id": 99,
+    "category": "문법과 뉘앙스",
+    "ko": "나 큰일 났어.",
+    "en": "I'm in trouble."
+  },
+  {
+    "id": 100,
+    "category": "문법과 뉘앙스",
+    "ko": "딸이 한 명 있어.",
+    "en": "I have a daughter.",
+    "situation": "",
+    "alternative": "I've got a daughter."
+  },
+  {
+    "id": 101,
+    "category": "문법과 뉘앙스",
+    "ko": "좋은 생각이 있어.",
+    "en": "I've got an idea.",
+    "situation": "",
+    "alternative": "I have an idea."
+  },
+  {
+    "id": 102,
+    "category": "문법과 뉘앙스",
+    "ko": "집에 도착하면 전화할게.",
+    "en": "I'll call you when I get home.",
+    "situation": "",
+    "alternative": "",
+    "note": "미래를 나타내는 시간 부사절에서는 현재형을 써요."
+  },
+  {
+    "id": 103,
+    "category": "문법과 뉘앙스",
+    "ko": "엄마 퇴근하고 집에 오면 같이 놀자.",
+    "en": "Let's play when I get home from work."
+  },
+  {
+    "id": 104,
+    "category": "문법과 뉘앙스",
+    "ko": "비가 오면 집에 있을 거야.",
+    "en": "If it rains, I'll stay home."
+  },
+  {
+    "id": 105,
+    "category": "문법과 뉘앙스",
+    "ko": "언제 개설될지 모르겠어.",
+    "en": "I don't know when it will open.",
+    "situation": "",
+    "alternative": "",
+    "note": "간접의문문이므로 will을 쓸 수 있어요."
+  },
+  {
+    "id": 106,
+    "category": "문법과 뉘앙스",
+    "ko": "가위 어디 있어?",
+    "en": "Where are the scissors?",
+    "situation": "",
+    "alternative": "",
+    "note": "scissors는 복수 취급해요."
+  },
+  {
+    "id": 107,
+    "category": "문법과 뉘앙스",
+    "ko": "네가 좋아하면 좋겠어.",
+    "en": "I hope you like it."
+  },
+  {
+    "id": 108,
+    "category": "문법과 뉘앙스",
+    "ko": "네가 한번 해봤으면 좋겠어.",
+    "en": "I'd like you to try it."
+  },
+  {
+    "id": 109,
+    "category": "문법과 뉘앙스",
+    "ko": "같이 갈 수 있으면 좋겠어.",
+    "en": "It would be nice if we could go together."
+  },
+  {
+    "id": 110,
+    "category": "문법과 뉘앙스",
+    "ko": "영어를 더 잘할 수 있으면 좋겠어.",
+    "en": "I wish I could speak English better."
+  },
+  {
+    "id": 111,
+    "category": "문법과 뉘앙스",
+    "ko": "네가 함께하면 정말 좋겠어.",
+    "en": "I'd love for you to join us."
+  },
+  {
+    "id": 112,
+    "category": "문법과 뉘앙스",
+    "ko": "네가 괜찮다면 나도 괜찮아.",
+    "en": "I'm fine with it as long as you are."
+  }
+]
