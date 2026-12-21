@@ -69,13 +69,14 @@
     "en": "Pull up your pants.",
     "situation": "",
     "alternative": "Pull your pants up.",
-    "note": "대명사를 쓰면 Pull them up."
+    "note": "pull up은 위로 끌어올린다는 뜻이에요. 대명사로 바꾸면 Pull them up.처럼 가운데에 넣어요."
   },
   {
     "id": 12,
     "category": "육아 영어",
     "ko": "바지 내리자.",
-    "en": "Let's pull your pants down."
+    "en": "Let's pull your pants down.",
+    "note": "아이에게 바로 시킬 때는 Pull your pants down. 대명사로 바꾸면 Pull them down.이라고 해요."
   },
   {
     "id": 13,
@@ -83,7 +84,8 @@
     "ko": "양말 벗자.",
     "en": "Let's take off your socks.",
     "situation": "",
-    "alternative": "Let's take your socks off."
+    "alternative": "Let's take your socks off.",
+    "note": "잡아당겨 벗는 동작을 강조하면 Pull your socks off. 또는 Pull them off.라고 해요. 그냥 벗으라는 말은 Take your socks off.가 자연스러워요."
   },
   {
     "id": 14,
@@ -1232,5 +1234,239 @@
     "situation": "아침마다 바쁜 이유를 구체적으로 설명해요.",
     "alternative": "Mornings are hectic because I have to get us both ready at the same time.",
     "note": "get my daughter ready는 ‘딸이 준비하도록 챙기다’, get ready는 ‘내가 준비하다’예요. us both는 나와 딸을 함께 가리켜요."
+  },
+  {
+    "id": 171,
+    "category": "운전과 교통",
+    "ko": "여기 길가에 잠깐 세워 줄래?",
+    "en": "Can you pull over here?",
+    "situation": "차를 타고 가다가 길가에 잠시 멈춰 달라고 해요.",
+    "alternative": "Could you pull over for a second?",
+    "note": "pull over는 도로 가장자리로 차를 옮겨 세우는 거예요. 직접 운전할 때는 I need to pull over.라고 해요."
+  },
+  {
+    "id": 172,
+    "category": "운전과 교통",
+    "ko": "경찰이 내 차를 세웠어.",
+    "en": "The police pulled me over.",
+    "situation": "운전 중 경찰의 정차 지시를 받았어요.",
+    "alternative": "I got pulled over.",
+    "note": "경찰이 운전자를 세우면 pull someone over예요. I pulled over.는 내가 차를 길가에 세웠다는 뜻이에요."
+  },
+  {
+    "id": 173,
+    "category": "운전과 교통",
+    "ko": "건물 앞에 차를 대 줘.",
+    "en": "Pull up in front of the building.",
+    "situation": "건물 입구에서 내리려고 해요.",
+    "alternative": "Can you pull up to the entrance?",
+    "note": "pull up은 차가 특정 지점까지 와서 멈추는 동작이에요. 길가로 비켜 세우는 데 초점을 두면 pull over예요."
+  },
+  {
+    "id": 174,
+    "category": "운전과 교통",
+    "ko": "차 한 대가 내 옆에 와서 멈췄어.",
+    "en": "A car pulled up next to me.",
+    "situation": "신호를 기다리는데 옆 차선에 차가 섰어요.",
+    "alternative": "A car pulled up beside me.",
+    "note": "pull up next to someone은 누군가 옆까지 차를 몰고 와서 멈춘다는 뜻이에요."
+  },
+  {
+    "id": 175,
+    "category": "운전과 교통",
+    "ko": "나 방금 차로 도착했어.",
+    "en": "I just pulled up.",
+    "situation": "데리러 와서 차를 세운 뒤 전화를 해요.",
+    "alternative": "I just pulled up out front.",
+    "note": "out front를 붙이면 건물이나 집 앞에 도착했다는 뜻이에요."
+  },
+  {
+    "id": 176,
+    "category": "운전과 교통",
+    "ko": "나 지금 주차장에서 나가는 중이야.",
+    "en": "I'm pulling out of the parking lot.",
+    "situation": "주차장 출구를 지나 도로로 나가고 있어요.",
+    "alternative": "I'm leaving the parking lot now.",
+    "note": "차로 나오는 장소 앞에는 out of를 붙여요. 주차 칸에서 차를 빼는 건 pull out of a parking spot이에요."
+  },
+  {
+    "id": 177,
+    "category": "운전과 교통",
+    "ko": "차 한 대가 갑자기 내 앞으로 튀어나왔어.",
+    "en": "A car suddenly pulled out in front of me.",
+    "situation": "옆길에 있던 차가 내가 달리는 도로로 나왔어요.",
+    "alternative": "A car pulled out right in front of me.",
+    "note": "pull out은 차가 옆길이나 정차한 곳에서 도로로 나오는 동작이에요. right in front of me는 ‘내 바로 앞에’예요."
+  },
+  {
+    "id": 178,
+    "category": "운전과 교통",
+    "ko": "나 지금 주차장에 들어가는 중이야.",
+    "en": "I'm pulling into the parking lot.",
+    "situation": "차로 주차장 입구에 들어서고 있어요.",
+    "alternative": "I'm just pulling in now.",
+    "note": "목적지를 말하면 pull into + 장소, 이미 어디인지 알면 pull in만 써도 돼요. 나올 때는 pull out of를 써요."
+  },
+  {
+    "id": 179,
+    "category": "운전과 교통",
+    "ko": "버스가 방금 들어왔어.",
+    "en": "The bus just pulled in.",
+    "situation": "정류장에 버스가 도착했어요.",
+    "alternative": "The bus just arrived.",
+    "note": "기차가 역에 들어올 때도 pull in을 써요. 기차라면 ‘기차가 방금 들어왔어’라는 뜻이에요."
+  },
+  {
+    "id": 180,
+    "category": "운전과 교통",
+    "ko": "버스가 정류장에서 출발했어.",
+    "en": "The bus pulled away from the stop.",
+    "situation": "멈춰 있던 버스가 움직이기 시작했어요.",
+    "alternative": "The bus pulled away.",
+    "note": "pull away는 차량이 정차해 있던 곳에서 출발해 멀어지는 모습이에요."
+  },
+  {
+    "id": 181,
+    "category": "일상 회화",
+    "ko": "휴대폰 좀 꺼내 봐.",
+    "en": "Pull out your phone.",
+    "situation": "주머니에서 휴대폰을 꺼내 달라고 해요.",
+    "alternative": "Pull your phone out.",
+    "note": "명사는 out 앞뒤에 둘 수 있어요. 대명사라면 Pull it out.으로 말해요."
+  },
+  {
+    "id": 182,
+    "category": "일상 회화",
+    "ko": "블라인드 좀 내려 줘.",
+    "en": "Pull down the blinds.",
+    "situation": "햇빛이 눈부셔서 블라인드를 내리려고 해요.",
+    "alternative": "Pull the blinds down.",
+    "note": "대명사로 바꾸면 Pull them down.이에요. blinds는 보통 복수로 써요."
+  },
+  {
+    "id": 183,
+    "category": "육아 영어",
+    "ko": "이불 좀 끌어올려.",
+    "en": "Pull the blanket up.",
+    "situation": "아이가 잘 때 어깨가 이불 밖으로 나왔어요.",
+    "alternative": "Pull it up over your shoulders.",
+    "note": "pull it up over your shoulders는 어깨까지 덮이게 끌어올리라는 뜻이에요."
+  },
+  {
+    "id": 184,
+    "category": "육아 영어",
+    "ko": "가방에서 그거 꺼내 봐.",
+    "en": "Pull it out of your bag.",
+    "situation": "아이가 가방 안에 든 물건을 꺼내려고 해요.",
+    "alternative": "Take it out of your bag.",
+    "note": "pull it out of는 무언가를 잡아 꺼내는 동작이 떠올라요. it은 pull과 out 사이에 들어가요."
+  },
+  {
+    "id": 185,
+    "category": "육아 영어",
+    "ko": "엄마 머리카락 잡아당기지 마!",
+    "en": "Don't pull my hair!",
+    "situation": "아이가 머리카락을 잡아당겨요.",
+    "alternative": "Please don't pull my hair.",
+    "note": "여기서 pull은 단독으로 ‘잡아당기다’라는 뜻이에요. my hair를 바로 뒤에 붙여요."
+  },
+  {
+    "id": 186,
+    "category": "육아 영어",
+    "ko": "엄마 옷 잡아당기지 마.",
+    "en": "Don't pull on my shirt.",
+    "situation": "아이가 엄마를 부르려고 옷자락을 당겨요.",
+    "alternative": "Don't tug on my shirt.",
+    "note": "pull on my shirt는 옷을 잡아당기는 동작이에요. tug는 짧게 잡아당기는 느낌이에요."
+  },
+  {
+    "id": 187,
+    "category": "육아 영어",
+    "ko": "스티커 떼어 봐.",
+    "en": "Peel the sticker off.",
+    "situation": "붙어 있는 스티커를 한쪽 끝부터 떼어 내요.",
+    "alternative": "Pull the sticker off.",
+    "note": "얇은 스티커를 벗겨 내면 peel off, 잡아당겨 떼면 pull off라고 해요. 대명사를 쓰면 Peel it off. 또는 Pull it off.예요."
+  },
+  {
+    "id": 188,
+    "category": "육아 영어",
+    "ko": "장화 신어.",
+    "en": "Pull on your boots.",
+    "situation": "아이가 장화를 잡아당겨 신어요.",
+    "alternative": "Pull your boots on.",
+    "note": "신거나 입는 뜻의 pull on은 분리할 수 있어요. Pull them on.처럼 말해요."
+  },
+  {
+    "id": 189,
+    "category": "육아 영어",
+    "ko": "양쪽으로 잡아당겨서 분리해 봐.",
+    "en": "Pull it apart.",
+    "situation": "붙어 있는 장난감 부품을 분리해요.",
+    "alternative": "Pull the pieces apart.",
+    "note": "apart는 서로 떨어지게 한다는 뜻이에요. 조각 여러 개를 가리키면 Pull them apart.라고 해요."
+  },
+  {
+    "id": 190,
+    "category": "육아 영어",
+    "ko": "머리를 뒤로 넘겨 봐.",
+    "en": "Pull your hair back.",
+    "situation": "머리카락이 얼굴을 가려서 뒤로 모으라고 해요.",
+    "alternative": "Pull it back.",
+    "note": "pull back은 뒤로 당기는 동작이에요. 묶으라고 할 때는 Tie your hair back.이라고 해요."
+  },
+  {
+    "id": 191,
+    "category": "직장 영어",
+    "ko": "우리 진짜 그 어려운 일을 해냈어!",
+    "en": "We actually pulled it off!",
+    "situation": "성공하기 어려워 보였던 일을 마쳤어요.",
+    "alternative": "We really pulled it off!",
+    "note": "어려운 일을 해내면 pull it off라고 해요. 상대를 칭찬할 땐 You pulled it off!라고 해요."
+  },
+  {
+    "id": 192,
+    "category": "일상 회화",
+    "ko": "네가 그걸 어떻게 해냈는지 모르겠어.",
+    "en": "I don't know how you pulled it off.",
+    "situation": "상대가 어려운 일을 해내서 감탄해요.",
+    "alternative": "How did you pull that off?",
+    "note": "직접 물으면 How did you ...?, 문장 안에서는 how you pulled ... 순서예요."
+  },
+  {
+    "id": 193,
+    "category": "일상 회화",
+    "ko": "나 좀 마음을 추슬러야겠어.",
+    "en": "I need to pull myself together.",
+    "situation": "당황한 뒤 다시 침착해지려고 해요.",
+    "alternative": "I need a minute to pull myself together.",
+    "note": "다른 사람에게 Pull yourself together!라고 하면 ‘정신 차려!’처럼 강하게 들릴 수 있어요."
+  },
+  {
+    "id": 194,
+    "category": "직장 영어",
+    "ko": "우리 힘을 합치자.",
+    "en": "Let's pull together.",
+    "situation": "함께 어려운 상황을 해결하자고 제안해요.",
+    "alternative": "We need to pull together.",
+    "note": "여럿이 pull together 하면 협력한다는 뜻이에요. pull myself together는 내 마음을 추스른다는 뜻이에요."
+  },
+  {
+    "id": 195,
+    "category": "일상 회화",
+    "ko": "그분은 이 고비를 잘 넘기실 거야.",
+    "en": "She'll pull through.",
+    "situation": "아픈 사람이 회복할 거라고 친구를 안심시켜요.",
+    "alternative": "I think she'll pull through.",
+    "note": "pull through는 심각한 질병이나 위기를 이겨 내고 회복한다는 뜻이에요."
+  },
+  {
+    "id": 196,
+    "category": "직장 영어",
+    "ko": "프로젝트를 끝내려고 밤을 새웠어.",
+    "en": "I pulled an all-nighter to finish the project.",
+    "situation": "마감 전날 밤새 일한 얘기를 해요.",
+    "alternative": "I stayed up all night to finish the project.",
+    "note": "pull an all-nighter는 일이나 공부를 하느라 밤을 새운다는 관용 표현이에요. 구동사와 구별해서 익혀 두세요."
   }
 ]
