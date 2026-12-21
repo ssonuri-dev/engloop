@@ -1013,5 +1013,140 @@
     "situation": "본업 외에 하는 일이 있다고 말해요.",
     "alternative": "I have a side hustle.",
     "note": "side job은 부업 전반에 쓸 수 있어요. side hustle은 따로 수익을 내는 일을 가볍게 말할 때 자주 써요."
+  },
+  {
+    "id": 147,
+    "category": "일상 회화",
+    "ko": "같이 영어 공부할 시간을 정하자!",
+    "en": "Let's pick a time to practice English together!",
+    "situation": "함께 공부할 시간을 정하자고 제안해요.",
+    "alternative": "It would be nice if we set a time to study English together.",
+    "note": "Let's pick a time은 바로 정하자는 제안이고, It would be nice if we set ...은 ‘정하면 좋겠어’라는 부드러운 바람이에요."
+  },
+  {
+    "id": 148,
+    "category": "육아 영어",
+    "ko": "우리 같이 자러 갈까?",
+    "en": "How about we go to bed together?",
+    "situation": "잠잘 시간이 돼서 아이에게 말해요.",
+    "alternative": "How about we go to sleep together?",
+    "note": "go to bed는 잠자리에 들다, go to sleep은 잠들다예요. 잠을 좀 자자고 할 때는 Let's get some sleep.이라고 해요."
+  },
+  {
+    "id": 149,
+    "category": "수업 상담",
+    "ko": "아이가 몸이 안 좋아서 내일 오픈 플레이에 못 갈 수도 있어요.",
+    "en": "She might not make it to Open Play tomorrow because she's not feeling well.",
+    "situation": "아직 결석이 확정되지는 않았어요.",
+    "alternative": "She's not feeling well, so she might have to miss Open Play tomorrow.",
+    "note": "attend도 맞지만 선생님께 문자할 때는 make it to가 더 편한 말투예요. 지금 몸 상태를 말할 때는 she's not feeling well이 자연스러워요."
+  },
+  {
+    "id": 150,
+    "category": "수업 상담",
+    "ko": "얼른 나으셨으면 좋겠어요. 아이가 다음 수업에 갈 수 있을지 알려드릴게요.",
+    "en": "I hope you feel better soon. I'll let you know whether she can make it to the next class.",
+    "situation": "몸이 안 좋은 선생님께 안부를 전하고 아이의 참석 여부를 나중에 알리기로 해요.",
+    "alternative": "Hope you feel better soon! I'll let you know if she can come to the next class.",
+    "note": "여기서 whether와 if는 ‘~인지’라는 뜻이라 둘 다 가능해요. can은 참석할 수 있는지를 강조해요. I hope you're feeling better soon도 쓸 수 있어요."
+  },
+  {
+    "id": 151,
+    "category": "수업 상담",
+    "ko": "오늘은 이 아이 혼자 수업을 듣나요?",
+    "en": "Is she the only student today?",
+    "situation": "수업에 온 아이가 한 명뿐인지 물어봐요.",
+    "alternative": "Is it just her today?",
+    "note": "누구 얘기인지 분명할 때는 Is it just her today?로 짧게 물어도 돼요."
+  },
+  {
+    "id": 152,
+    "category": "수업 상담",
+    "ko": "아이 코트는 어떻게 할까요?",
+    "en": "What should I do with her coat?",
+    "situation": "수업 전에 아이 외투를 어디에 두면 좋을지 물어봐요.",
+    "alternative": "Where should I put her coat?",
+    "note": "What should I do with ...?는 어떻게 처리할지, Where should I put ...?는 어디에 놓을지 물어요."
+  },
+  {
+    "id": 153,
+    "category": "수업 상담",
+    "ko": "여기 두고 갈까요, 아니면 챙겨 갈까요?",
+    "en": "Should I leave it here or take it with me?",
+    "situation": "아이의 외투를 들고 나갈지 물어봐요.",
+    "alternative": "Should I leave it here or take it?",
+    "note": "leave it here는 여기에 두다, take it with me는 내가 갈 때 챙겨 가다예요."
+  },
+  {
+    "id": 154,
+    "category": "일상 회화",
+    "ko": "괜찮아요! 시간 되실 때 알려주세요.",
+    "en": "No worries! Just let me know when you're available.",
+    "situation": "상대가 일정 변경에 대해 미안하다고 했어요.",
+    "alternative": "No worries! Just let me know when you're free.",
+    "note": "No worries!는 사과에는 ‘괜찮아요’, 감사에는 ‘별말씀을요’로 답할 때 써요. Please let me know when you're available.도 맞고 조금 더 격식 있어요."
+  },
+  {
+    "id": 155,
+    "category": "수업 상담",
+    "ko": "말씀하셨던 일대일 수업이 궁금해서요.",
+    "en": "I was just wondering about the one-on-one class you mentioned.",
+    "situation": "전에 들은 개별 수업에 대해 다시 문의해요.",
+    "alternative": "Could you tell me more about the one-on-one class you mentioned?",
+    "note": "명사를 바로 이을 때는 wonder about을 써요. 전에 언급한 수업은 the class you mentioned가 자연스러워요."
+  },
+  {
+    "id": 156,
+    "category": "일상 회화",
+    "ko": "메시지 남겨 주시면 확인할게요.",
+    "en": "If you leave me a message, I'll check it.",
+    "situation": "바로 전화를 받기 어려워요.",
+    "alternative": "Just leave me a message and I'll check it later.",
+    "note": "leave me a message는 ‘나에게 메시지를 남기다’예요. check it의 it은 그 메시지를 가리켜요."
+  },
+  {
+    "id": 157,
+    "category": "수업 상담",
+    "ko": "커뮤니티 크레딧을 구매하고 이번 일요일 오후 4시부터 5시까지 오픈 플레이를 예약하고 싶어요.",
+    "en": "I'd like to buy community credits and book a spot for Open Play this Sunday from 4 to 5 p.m.",
+    "situation": "크레딧 구매와 특정 시간대 예약을 한 번에 요청해요.",
+    "alternative": "I'd like to purchase community credits and book the Open Play session this Sunday from 4 to 5 p.m.",
+    "note": "buy는 일상적이고 purchase는 조금 더 격식 있어요. 시간을 말할 때는 from 4 to 5 p.m.처럼 from과 to를 짝지어요."
+  },
+  {
+    "id": 158,
+    "category": "일상 회화",
+    "ko": "좀 더 고민해 볼게요.",
+    "en": "I'll think it over a bit more.",
+    "situation": "결정을 내리기 전에 시간을 더 갖고 싶어요.",
+    "alternative": "Let me give it a little more thought.",
+    "note": "think over는 곰곰이 생각해 보다예요. 대명사 it은 think와 over 사이에 넣어요."
+  },
+  {
+    "id": 159,
+    "category": "일상 회화",
+    "ko": "이번 주는 시간이 좀 빠듯해요.",
+    "en": "My schedule is pretty tight this week.",
+    "situation": "약속 잡을 시간이 많지 않아요.",
+    "alternative": "I'm pretty booked up this week.",
+    "note": "a tight schedule은 일정에 여유가 별로 없다는 뜻이에요. pretty는 여기서 ‘꽤’예요."
+  },
+  {
+    "id": 160,
+    "category": "일상 회화",
+    "ko": "본의 아니게 들었어요.",
+    "en": "I couldn't help but overhear.",
+    "situation": "옆 사람 대화가 들려서 조심스럽게 말을 꺼내요.",
+    "alternative": "Sorry, I couldn't help but overhear.",
+    "note": "overhear는 우연히 듣다예요. couldn't help but 뒤에는 동사원형을 써요. 일부러 엿들었다는 뉘앙스는 없어요."
+  },
+  {
+    "id": 161,
+    "category": "문법과 뉘앙스",
+    "ko": "다음 주는요, 화요일에 시간 돼요.",
+    "en": "As for next week, I'm free on Tuesday.",
+    "situation": "이번 주 얘기를 마치고 다음 주 일정으로 화제를 돌려요.",
+    "alternative": "As for next week, Tuesday works for me.",
+    "note": "As for ...는 ‘~에 대해서는’이라는 뜻이에요. 여러 주제 중 하나로 화제를 옮기거나 앞의 내용과 구분할 때 써요."
   }
 ]
