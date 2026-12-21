@@ -12,23 +12,43 @@ const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replac
 function day(t=Date.now(),n=0){let d=new Date(t);d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE')}
 const by=id=>cards.find(c=>c.id===id),rev=c=>state.reviews[c.id],due=()=>cards.filter(c=>rev(c)?.due<=Date.now()).sort((a,b)=>rev(a).due-rev(b).due),next=()=>due()[0]||cards.find(c=>!rev(c))
 function go(i,id=null){page=i;chosen=id;show=false;render();scrollTo(0,0)}
+function reviewPlan(c,r){
+ const prev=rev(c)
+ const monthly=r===3||(r===2&&prev?.monthly===true)
+ const level=r<2?0:Math.min((prev?.level||0)+1,5)
+ const days=monthly?30:[1,3,7,14,30,60][level]
+ return {monthly,level,days,label:r===0?'10분 후':days+'일 후'}
+}
 function rate(id,r){
- let prior=rev(by(id))?.level||0,level=r===2?Math.min(prior+1,5):0,t=Date.now(),d=new Date(t)
- if(!r)d.setMinutes(d.getMinutes()+10);else d.setDate(d.getDate()+[1,3,7,14,30,60][level])
- state.reviews[id]={level,due:+d};state.history.push({id,r,t});chosen=null;show=false;save();render();toast('다음 복습 · '+(!r?'10분 후':[1,3,7,14,30,60][level]+'일 후'))
+ const {level,monthly,days,label}=reviewPlan(by(id),r)
+ const t=Date.now(),d=new Date(t)
+ if(r===0)d.setMinutes(d.getMinutes()+10)
+ else d.setDate(d.getDate()+days)
+ state.reviews[id]={level,due:+d,monthly}
+ state.history.push({id,r,t});chosen=null;show=false;save();render()
+ toast('다음 복습 · '+label+(monthly?' (매달 복습)':''))
+}
+function ratingButtons(c){
+ const active=rev(c)?.monthly===true
+ const labels=['몰랐어요','헷갈렸어요',active?'알았어요 · 매달 유지':'알았어요',active?'자동 간격':'매달 복습']
+ return '<div class="foot multi" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr))">'+labels.map((s,i)=>{
+  const r=i===3&&active?4:i
+  const style=(active?i===2:i===3)?' style="background:#e9e3ff;color:#552bc1;border-color:#c8baff"':''
+  return '<button'+style+' onclick="rate('+c.id+','+r+')">'+s+'<small>'+reviewPlan(c,r).label+'</small></button>'
+ }).join('')+'</div>'
 }
 function star(id){state.fav=state.fav.includes(id)?state.fav.filter(v=>v!==id):[...state.fav,id];save();if(page===1)list();else render()}
 function say(id){if(!window.speechSynthesis)return toast('이 브라우저는 음성을 지원하지 않아요.');speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(by(id).en);u.lang='en-US';u.rate=.92;u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))toast('기기의 영어 음성을 확인하세요.')};speechSynthesis.speak(u)}
 function btn(c,n){return '<button class="plain" aria-label="'+(n==='star'?'즐겨찾기 전환':'영어 듣기')+'" onclick="'+(n==='star'?'star':'say')+'('+c.id+')">'+icon(n,n==='star'&&state.fav.includes(c.id))+'</button>'}
 const wave='<svg class="wave" viewBox="0 0 650 180" preserveAspectRatio="none" fill="none">'+Array.from({length:42},(_,i)=>'<path stroke="'+(i<21?'#9a7aff':'#728bff')+'" stroke-width=".85" opacity=".34" d="M-5 '+(30+i*3.5)+' C170 '+(230-i*4)+' 210 '+(25+i*5)+' 360 '+(110+i*1.9)+' S550 '+(215-i*5)+' 667 '+(16+i*3.5)+'"/>').join('')+'</svg>'
 function card(c){if(!c)return '<article>'+wave+'<div class=center><h2>지금 복습할 표현을 모두 마쳤어요.</h2><p>다음 복습 · '+new Date(Math.min(...cards.map(c=>rev(c).due))).toLocaleString('ko')+'</p><button onclick="go(1)">표현 둘러보기</button></div></article>'
-return '<article>'+wave+'<div class=row><span class=tag>'+c.category+'</span><div><small>'+(rev(c)?'복습':'새 표현')+' · '+String(c.id).padStart(3,0)+'</small> '+btn(c,'star')+'</div></div><div class=center><small>'+esc(c.situation||'영어로 소리 내어 말해 보세요.')+'</small><div class=phrase>'+esc(c.ko)+'</div>'+(show?'<div class="phrase en">'+esc(c.en)+' '+btn(c,'sound')+'</div>'+(c.note||c.alternative?'<div class=note>'+[c.alternative,c.note].filter(Boolean).map(esc).join('<br>')+'</div>':''):'')+'</div>'+(show?'<div class="foot multi">'+['몰랐어요','헷갈렸어요','알았어요'].map((s,i)=>'<button '+(i===2?'class=primary style="background:#e9e3ff;color:#552bc1;box-shadow:none"':'')+' onclick="rate('+c.id+','+i+')">'+s+'<small>'+['10분 후','1일 후',[3,7,14,30,60,60][rev(c)?.level||0]+'일 후'][i]+'</small></button>').join('')+'</div>':'<div class=foot><button class=primary onclick="chosen='+c.id+';show=true;render()">정답 확인　'+icon('arrow')+'</button></div>')+'</article>'}
+return '<article>'+wave+'<div class=row><span class=tag>'+c.category+'</span><div><small>'+(rev(c)?.monthly?'매달 복습':rev(c)?'복습':'새 표현')+' · '+String(c.id).padStart(3,0)+'</small> '+btn(c,'star')+'</div></div><div class=center><small>'+esc(c.situation||'영어로 소리 내어 말해 보세요.')+'</small><div class=phrase>'+esc(c.ko)+'</div>'+(show?'<div class="phrase en">'+esc(c.en)+' '+btn(c,'sound')+'</div>'+(c.note||c.alternative?'<div class=note>'+[c.alternative,c.note].filter(Boolean).map(esc).join('<br>')+'</div>':''):'')+'</div>'+(show?ratingButtons(c):'<div class=foot><button class=primary onclick="chosen='+c.id+';show=true;render()">정답 확인　'+icon('arrow')+'</button></div>')+'</article>'}
 function summary(){
  let dates=new Set(state.history.map(x=>day(x.t))),today=new Set(state.history.filter(x=>day(x.t)===day()).map(x=>x.id)).size,streak=0,j=dates.has(day())?0:1
  while(dates.has(day(Date.now(),-j++)))streak++
  return '<aside><div class=row><h2>이번 주 학습</h2><em>'+streak+'일 연속</em></div><div class=week>'+[...'월화수목금토일'].map((s,i)=>{let d=day(Date.now(),i-(new Date().getDay()+6)%7),ok=dates.has(d);return '<div>'+s+'<span class="dot '+(ok?'done ':'')+(d===day()?'today':'')+'">'+(ok?'✓':+d.slice(-2))+'</span></div>'}).join('')+'</div><hr><div class=row><b>오늘의 목표</b><b><em>'+today+'</em> / 15개</b></div><progress value="'+today+'" max=15></progress><small>'+(today>=15?'오늘 목표를 달성했어요!':(15-today)+'개 더 연습하면 목표 달성!')+'</small><hr><div class=stats>'+['전체 표현','학습한 표현','복습 대기'].map((s,i)=>'<div><strong>'+[cards.length,cards.filter(c=>rev(c)).length,due().length][i]+'</strong><small>'+s+'</small></div>').join('')+'</div></aside>'
 }
-function rows(a){return '<div class=list>'+(a.length?a.map(c=>'<div class="item row"><span class=tag>'+c.category+'</span><div><b>'+esc(c.en)+'</b><small>'+esc(c.ko)+'</small></div>'+btn(c,'sound')+btn(c,'star')+'<button onclick="go(0,'+c.id+')">연습</button></div>').join(''):'<div class=item>표시할 표현이 없어요.</div>')+'</div>'}
+function rows(a){return '<div class=list>'+(a.length?a.map(c=>'<div class="item row"><span class=tag>'+c.category+'</span><div><b>'+esc(c.en)+'</b><small>'+esc(c.ko)+'</small>'+(rev(c)?.monthly?'<small><em>매달 복습 · '+day(rev(c).due)+'</em></small>':'')+'</div>'+btn(c,'sound')+btn(c,'star')+'<button onclick="go(0,'+c.id+')">연습</button></div>').join(''):'<div class=item>표시할 표현이 없어요.</div>')+'</div>'}
 function searchKey(value){
  return String(value).normalize('NFKC').toLowerCase().replace(/[\s'’‘]+/gu,'')
 }
