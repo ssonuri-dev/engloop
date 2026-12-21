@@ -29,15 +29,26 @@ function summary(){
  return '<aside><div class=row><h2>이번 주 학습</h2><em>'+streak+'일 연속</em></div><div class=week>'+[...'월화수목금토일'].map((s,i)=>{let d=day(Date.now(),i-(new Date().getDay()+6)%7),ok=dates.has(d);return '<div>'+s+'<span class="dot '+(ok?'done ':'')+(d===day()?'today':'')+'">'+(ok?'✓':+d.slice(-2))+'</span></div>'}).join('')+'</div><hr><div class=row><b>오늘의 목표</b><b><em>'+today+'</em> / 15개</b></div><progress value="'+today+'" max=15></progress><small>'+(today>=15?'오늘 목표를 달성했어요!':(15-today)+'개 더 연습하면 목표 달성!')+'</small><hr><div class=stats>'+['전체 표현','학습한 표현','복습 대기'].map((s,i)=>'<div><strong>'+[cards.length,cards.filter(c=>rev(c)).length,due().length][i]+'</strong><small>'+s+'</small></div>').join('')+'</div></aside>'
 }
 function rows(a){return '<div class=list>'+(a.length?a.map(c=>'<div class="item row"><span class=tag>'+c.category+'</span><div><b>'+esc(c.en)+'</b><small>'+esc(c.ko)+'</small></div>'+btn(c,'sound')+btn(c,'star')+'<button onclick="go(0,'+c.id+')">연습</button></div>').join(''):'<div class=item>표시할 표현이 없어요.</div>')+'</div>'}
-function list(){let a=cards.filter(c=>(!fav||state.fav.includes(c.id))&&(!cat||cat===c.category)&&Object.values(c).join(' ').toLowerCase().includes(q.toLowerCase()));$('results').innerHTML='<p class=muted>'+a.length+'개 표현</p>'+rows(a)}
+function searchKey(value){
+ return String(value).normalize('NFKC').toLowerCase().replace(/[\s'’‘]+/gu,'')
+}
+function list(){
+ const query=searchKey(q)
+ let a=cards.filter(c=>(!fav||state.fav.includes(c.id))&&(!cat||cat===c.category)&&(!query||Object.values(c).some(value=>searchKey(value).includes(query))));$('results').innerHTML='<p class=muted>'+a.length+'개 표현</p>'+rows(a)}
 function render(){
  $('tabs').innerHTML=['오늘의 학습','표현 노트','학습 기록'].map((s,i)=>'<button class="'+(i===page?'active':'')+'" onclick="go('+i+')">'+s+'</button>').join('')
  let h=state.history,latest=[...new Set(h.map(x=>x.id).reverse())].map(by).filter(Boolean),current=by(chosen)||next()
  let html='<div class=row><h1>'+['오늘의 학습','표현 노트','학습 기록'][page]+'</h1>'+(page===1?'<button class=primary onclick="add.showModal()">＋ 표현 추가</button>':'<span class=muted>'+new Date().toLocaleDateString('ko',{month:'long',day:'numeric',weekday:'long'})+'</span>')+'</div>'
  if(!page)html+='<div class=grid>'+card(current)+summary()+'</div><div class=row style="margin-top:30px"><h2>'+(latest.length?'최근 학습한 표현':'다음에 배울 표현')+'</h2><button class=plain onclick="go(1)">전체 보기　›</button></div>'+rows((latest.length?latest:cards.filter(c=>c!==current)).slice(0,3))
- if(page===1)html+='<div class=tools><input type=search placeholder="한국어 또는 영어 검색" value="'+esc(q)+'" oninput="q=this.value;list()"><select aria-label="분류" onchange="cat=this.value;list()"><option value="">전체 분류</option>'+[...new Set(cards.map(c=>c.category))].map(s=>'<option '+(cat===s?'selected':'')+'>'+s+'</option>').join('')+'</select><button class="'+(fav?'active':'')+'" onclick="fav=!fav;render()">'+icon('star',fav)+' 즐겨찾기</button></div><div id=results></div>'
+ if(page===1)html+='<div class=tools><input type=search placeholder="한국어 또는 영어 검색" value="'+esc(q)+'" id="noteSearch" aria-label="한국어 또는 영어 검색"><select aria-label="분류" onchange="cat=this.value;list()"><option value="">전체 분류</option>'+[...new Set(cards.map(c=>c.category))].map(s=>'<option '+(cat===s?'selected':'')+'>'+s+'</option>').join('')+'</select><button class="'+(fav?'active':'')+'" onclick="fav=!fav;render()">'+icon('star',fav)+' 즐겨찾기</button></div><div id=results></div>'
  if(page===2){let weak=latest.filter(c=>!rev(c).level);html='<div class=row><h1>학습 기록</h1><small>누적 연습 '+h.length+'회</small></div><div class=grid><aside><h2>다음 복습 일정</h2>'+([...latest].sort((a,b)=>rev(a).due-rev(b).due).slice(0,8).map(c=>'<p>'+esc(c.ko)+'<br><small>'+new Date(rev(c).due).toLocaleString('ko')+'</small></p>').join('')||'<p>첫 카드를 평가하면 일정이 생겨요.</p>')+'</aside>'+summary()+'</div><h2 style="margin-top:26px">다시 연습할 표현 · '+weak.length+'</h2>'+rows(weak)}
- $('app').innerHTML=(temp?'<p>브라우저 저장이 제한되어 있어요.</p>':'')+html;if(page===1)list()
+ $('app').innerHTML=(temp?'<p>브라우저 저장이 제한되어 있어요.</p>':'')+html;if(page===1){
+   $('noteSearch').addEventListener('input',event=>{
+     q=event.target.value
+     list()
+   })
+   list()
+ }
 }
 $('form').onsubmit=e=>{e.preventDefault();let v=Object.fromEntries(new FormData(e.target));if(!v.ko.trim()||!v.en.trim())return;let c={...v,category:'내 표현',id:Date.now()};state.custom.push(c);cards.push(c);save();e.target.reset();$('add').close();q='';fav=false;cat='';go(0,c.id)}
 function download(name,s){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:name.endsWith('html')?'text/html':'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
