@@ -1542,5 +1542,50 @@
     "situation": "“Want another cookie?”처럼 음식이나 음료를 권할 때 장난스럽게 받아들여요.",
     "alternative": "Sure, thanks!",
     "note": "I don't mind.는 ‘난 상관없어’지만, Don't mind if I do.는 제안을 흔쾌히 받아들이는 말이에요."
+  },
+  {
+    "id": 205,
+    "category": "일상 회화",
+    "ko": "나 감기 걸리려나 봐.",
+    "en": "I might be coming down with a cold.",
+    "situation": "목이 살짝 따끔거려서 감기 기운이 있는 것 같아요.",
+    "alternative": "I think I'm coming down with a cold.",
+    "note": "be coming down with는 증상이 막 나타나는 느낌이에요. I might catch a cold.는 앞으로 감기에 걸릴 가능성을 말할 때 써요."
+  },
+  {
+    "id": 206,
+    "category": "일상 회화",
+    "ko": "나 독감에 걸리려나 봐.",
+    "en": "I might be coming down with the flu.",
+    "situation": "몸이 으슬으슬해서 독감 기운이 있는 것 같다고 말해요.",
+    "alternative": "I think I'm coming down with the flu.",
+    "note": "미국 영어에서는 감기는 a cold, 독감은 the flu라고 해요. 어떤 병인지 모르겠다면 I might be coming down with something.이라고 해요."
+  },
+  {
+    "id": 207,
+    "category": "일상 회화",
+    "ko": "나 몸이 좀 안 좋아.",
+    "en": "I'm feeling under the weather.",
+    "situation": "어디가 아픈지 자세히 말하지 않고 컨디션이 좋지 않다고 해요.",
+    "alternative": "I'm feeling a little under the weather.",
+    "note": "under the weather는 몸이 좀 아프거나 평소보다 컨디션이 좋지 않을 때 쓰는 일상 표현이에요."
+  },
+  {
+    "id": 208,
+    "category": "일상 회화",
+    "ko": "피로감이 느껴져요.",
+    "en": "I'm feeling fatigued.",
+    "situation": "진료실에서 기운이 없고 몸이 지친 느낌을 설명해요.",
+    "alternative": "I'm feeling really tired.",
+    "note": "fatigued는 일상적인 tired보다 격식 있는 표현이에요. 친구에게 푹 지쳤다고 할 때는 I'm wiped out.도 자연스러워요."
+  },
+  {
+    "id": 209,
+    "category": "일상 회화",
+    "ko": "나 기침이 정말 심해.",
+    "en": "I have a really bad cough.",
+    "situation": "기침이 심해서 통화하기 어렵다고 친구에게 설명해요.",
+    "alternative": "I've got a really bad cough.",
+    "note": "cough를 명사로 쓰면 have a cough라고 해요. 기침을 자주 한다는 점을 강조할 때는 I've been coughing a lot.이라고 해요."
   }
 ]
