@@ -1587,5 +1587,59 @@
     "situation": "기침이 심해서 통화하기 어렵다고 친구에게 설명해요.",
     "alternative": "I've got a really bad cough.",
     "note": "cough를 명사로 쓰면 have a cough라고 해요. 기침을 자주 한다는 점을 강조할 때는 I've been coughing a lot.이라고 해요."
+  },
+  {
+    "id": 210,
+    "category": "일상 회화",
+    "ko": "근데 얼굴이 좀 달아오른 것 같은데.",
+    "en": "You look flushed, though.",
+    "situation": "친구가 괜찮다고 하는데 얼굴이 평소보다 붉어 보여요.",
+    "alternative": "Your face looks a little red, though.",
+    "note": "flushed는 얼굴에 열이 올라 붉어진 모습을 말해요. 문장 끝의 though는 앞말과 다른 생각을 ‘근데 ~한데’처럼 덧붙여요."
+  },
+  {
+    "id": 211,
+    "category": "일상 회화",
+    "ko": "너 금방이라도 기절할 것 같아 보여.",
+    "en": "You look like you're about to faint.",
+    "situation": "상대가 어지럽다고 하더니 얼굴이 창백해지고 휘청거려요.",
+    "alternative": "You look like you're about to pass out.",
+    "note": "be about to는 ‘막 ~하려는 참이다’라는 뜻이에요. faint와 pass out은 여기서 의식을 잃고 쓰러진다는 뜻이에요."
+  },
+  {
+    "id": 212,
+    "category": "일상 회화",
+    "ko": "너 너무 피곤해서 곧 곯아떨어질 것 같아.",
+    "en": "You look like you're about to crash.",
+    "situation": "밤을 새운 친구가 소파에서 졸고 있어요.",
+    "alternative": "You look like you're about to fall asleep.",
+    "note": "피곤한 사람에게 쓰는 crash는 기운이 다해 곯아떨어진다는 뜻의 구어체예요. 의식을 잃고 기절할 것 같을 때는 faint를 써요."
+  },
+  {
+    "id": 213,
+    "category": "일상 회화",
+    "ko": "목소리 들으니까 코가 막힌 것 같네.",
+    "en": "You sound congested.",
+    "situation": "전화하는데 상대방 목소리에 코맹맹이 소리가 나요.",
+    "alternative": "You sound stuffed up.",
+    "note": "목소리로 짐작할 때는 sound를 써요. congested는 여기서 코가 막힌 상태를 뜻하고, stuffed up은 좀 더 편한 말투예요."
+  },
+  {
+    "id": 214,
+    "category": "일상 회화",
+    "ko": "목소리 들으니까 몸이 별로 안 좋은 것 같아.",
+    "en": "You don't sound too good.",
+    "situation": "친구와 통화하는데 목소리에 힘이 없어서 걱정돼요.",
+    "alternative": "You don't sound so good.",
+    "note": "여기서 don't sound too good은 목소리를 듣고 몸 상태가 안 좋아 보인다고 말하는 표현이에요. 상대의 안부를 물을 땐 Are you okay?를 덧붙여요."
+  },
+  {
+    "id": 215,
+    "category": "일상 회화",
+    "ko": "오늘은 평소 모습이랑 좀 달라 보여.",
+    "en": "You don't look like your usual self.",
+    "situation": "평소에 활기차던 친구가 오늘따라 기운이 없어 보여요.",
+    "alternative": "You don't seem like yourself today.",
+    "note": "your usual self는 ‘평소의 너’예요. look은 눈에 보이는 모습에, seem은 말투나 행동을 포함한 전반적인 인상에 초점을 둬요."
   }
 ]
