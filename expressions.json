@@ -514,7 +514,10 @@
     "id": 81,
     "category": "수업 상담",
     "ko": "좀 더 여유로울 거예요.",
-    "en": "It'll be less hectic."
+    "en": "It'll be less hectic.",
+    "situation": "선생님이 아이에게 좀 더 차분하게 연습할 수 있는 수업을 추천해요.",
+    "alternative": "Things are finally a little less hectic.",
+    "note": "It'll be less hectic.은 앞으로 덜 정신없을 거라는 뜻이에요. Things are finally a little less hectic.은 ‘이제야 좀 여유가 생겼어요’처럼 이미 상황이 나아졌을 때 써요."
   },
   {
     "id": 82,
@@ -1129,7 +1132,7 @@
     "en": "My schedule is pretty tight this week.",
     "situation": "약속 잡을 시간이 많지 않아요.",
     "alternative": "I'm pretty booked up this week.",
-    "note": "a tight schedule은 일정에 여유가 별로 없다는 뜻이에요. pretty는 여기서 ‘꽤’예요."
+    "note": "a tight schedule은 일정에 여유가 별로 없다는 뜻이에요. pretty는 여기서 ‘꽤’예요. My schedule is pretty hectic this week.는 이번 주 일정이 정신없이 바쁘다는 뜻이에요. tight는 빈 시간이 부족하다는 점을 강조해요."
   },
   {
     "id": 160,
@@ -1175,5 +1178,59 @@
     "situation": "점심에 뭘 먹을지 묻는 동료에게 가볍게 먹을 생각이라고 답해요.",
     "alternative": "I'll just have something light for lunch.",
     "note": "a light lunch는 ‘가벼운 점심’, something light는 ‘부담 없이 먹을 만한 음식’이에요. 살짝 고민 중이면 I think I'll have a light lunch today. 가볍게 먹는다는 뜻으로 eat light도 써요. gonna는 going to를 편하게 말할 때 쓰는 표현이에요."
+  },
+  {
+    "id": 165,
+    "category": "일상 회화",
+    "ko": "오늘 정말 정신없는 하루였어.",
+    "en": "It's been a hectic day.",
+    "situation": "하루를 마무리하며 친구에게 오늘 어땠는지 얘기해요.",
+    "alternative": "My day has been hectic.",
+    "note": "busy는 할 일이 많다는 뜻이고, hectic은 여러 일이 몰려 정신없다는 느낌까지 줘요. 사람은 I'm busy., 하루는 My day is hectic.이라고 해요."
+  },
+  {
+    "id": 166,
+    "category": "일상 회화",
+    "ko": "우리 집은 아침마다 정신없어.",
+    "en": "Mornings are always hectic at our house.",
+    "situation": "가족이 매일 아침 동시에 외출 준비를 해요.",
+    "alternative": "My mornings are always hectic.",
+    "note": "반복되는 아침 풍경은 mornings처럼 복수로 표현해요. at our house는 ‘우리 집에서는’이라는 뜻이에요."
+  },
+  {
+    "id": 167,
+    "category": "일상 회화",
+    "ko": "요즘 좀 정신없이 지냈어.",
+    "en": "Things have been pretty hectic lately.",
+    "situation": "오랜만에 만난 친구가 요즘 어떻게 지내냐고 물어요.",
+    "alternative": "It's been hectic.",
+    "note": "things는 요즘 돌아가는 상황을 말해요. have been과 lately를 함께 쓰면 최근부터 지금까지 이어진 상태를 표현할 수 있어요."
+  },
+  {
+    "id": 168,
+    "category": "직장 영어",
+    "ko": "요즘 회사 일이 너무 정신없어.",
+    "en": "Work has been hectic lately.",
+    "situation": "최근 업무가 한꺼번에 몰려 바쁜 상황이에요.",
+    "alternative": "Things have been hectic at work lately.",
+    "note": "일 자체가 정신없이 돌아간다는 뜻으로 work를 주어로 써요. 내가 일로 바쁘다고 할 땐 I've been busy at work.도 좋아요."
+  },
+  {
+    "id": 169,
+    "category": "일상 회화",
+    "ko": "오늘 아침에 정신이 하나도 없었어.",
+    "en": "I had a hectic morning.",
+    "situation": "이미 지나간 오늘 아침에 대해 이야기해요.",
+    "alternative": "This morning was hectic.",
+    "note": "평소 아침은 Mornings are always hectic.이라고 하고, 특정한 아침을 돌아볼 때는 I had a hectic morning.이라고 해요."
+  },
+  {
+    "id": 170,
+    "category": "일상 회화",
+    "ko": "딸 유치원 갈 준비랑 내 출근 준비를 동시에 해야 해서 아침마다 정신이 없어.",
+    "en": "My mornings are always hectic because I have to get my daughter ready for kindergarten and get ready for work at the same time.",
+    "situation": "아침마다 바쁜 이유를 구체적으로 설명해요.",
+    "alternative": "Mornings are hectic because I have to get us both ready at the same time.",
+    "note": "get my daughter ready는 ‘딸이 준비하도록 챙기다’, get ready는 ‘내가 준비하다’예요. us both는 나와 딸을 함께 가리켜요."
   }
 ]
