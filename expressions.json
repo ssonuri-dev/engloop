@@ -752,5 +752,95 @@
     "en": "It's freezing out!",
     "alternative": "It's really freezing out!",
     "note": "freezing은 ‘엄청 춥다’는 뜻이라 really 없이도 충분히 강해요. 철자는 freezing이에요."
+  },
+  {
+    "id": 117,
+    "category": "일상 회화",
+    "ko": "A랑 B 둘 다 마음에 들어서 고민이야.",
+    "en": "I'm torn between A and B.",
+    "situation": "두 가지가 다 끌려서 고르기 어려워요.",
+    "alternative": "I can't decide between A and B.",
+    "note": "torn은 양쪽에 마음이 끌린다는 느낌이에요. 단순히 결정을 못 했을 때는 I can't decide가 잘 맞아요."
+  },
+  {
+    "id": 118,
+    "category": "일상 회화",
+    "ko": "A로 할지 B로 할지 아직 고민 중이야.",
+    "en": "I'm still debating whether to go with A or B.",
+    "situation": "두 선택지의 장단점을 따져 보고 있어요.",
+    "alternative": "I'm still trying to decide between A and B.",
+    "note": "go with는 여기서 ‘선택하다’라는 뜻이에요. 예를 들어 I'm debating whether to go with the blue one or the black one."
+  },
+  {
+    "id": 119,
+    "category": "일상 회화",
+    "ko": "신청할지 말지 아직 고민이야.",
+    "en": "I'm still on the fence about signing up.",
+    "situation": "신청할 마음이 반반이에요.",
+    "alternative": "I haven't decided whether to sign up yet.",
+    "note": "on the fence about 뒤에 명사나 동명사를 붙여요. 두 가지 중 하나를 고르는 상황에서는 torn between A and B도 자주 써요."
+  },
+  {
+    "id": 120,
+    "category": "직장 영어",
+    "ko": "회의를 조금 늦출 수 있을까요?",
+    "en": "Could we push our meeting back a bit?",
+    "situation": "동료에게 회의 시작 시간을 늦추자고 부탁해요.",
+    "alternative": "Could we push back our meeting time a bit?",
+    "note": "push back은 시간을 뒤로 미룬다는 뜻이에요. 30분 미루려면 Could we push our meeting back 30 minutes?"
+  },
+  {
+    "id": 121,
+    "category": "일상 회화",
+    "ko": "우리 약속 시간 좀 늦출 수 있을까?",
+    "en": "Can we push it back a little?",
+    "situation": "친구와 이미 정한 약속 얘기를 하고 있어요.",
+    "alternative": "Mind if we meet a little later?",
+    "note": "it은 앞에서 말한 약속을 가리켜요. 대명사는 push와 back 사이에 넣어요."
+  },
+  {
+    "id": 122,
+    "category": "일상 회화",
+    "ko": "혹시 약속을 조금 더 늦은 시간으로 변경할 수 있을까요?",
+    "en": "Would it be possible to reschedule for a little later?",
+    "situation": "예약 시간을 정중하게 조정하고 싶어요.",
+    "alternative": "Could we reschedule for a bit later?",
+    "note": "reschedule은 시간을 다시 잡는다는 뜻이에요. 오늘 중에 늦추려면 later today라고 해요."
+  },
+  {
+    "id": 123,
+    "category": "일상 회화",
+    "ko": "우리 약속 시간 좀 앞당길 수 있을까?",
+    "en": "Can we move it up?",
+    "situation": "이미 정한 시간보다 일찍 만나고 싶어요.",
+    "alternative": "Could we meet a little earlier?",
+    "note": "move up은 앞당기다, push back은 미루다예요. Can we move it up to two?는 ‘두 시로 앞당길 수 있을까?’예요."
+  },
+  {
+    "id": 124,
+    "category": "육아 영어",
+    "ko": "이제 진짜 감 잡아 가는구나!",
+    "en": "You're really getting the hang of this!",
+    "situation": "연습하면서 점점 잘하는 아이를 칭찬해요.",
+    "alternative": "You're really getting the hang of it!",
+    "note": "get the hang of는 ‘요령을 익히다’라는 뜻이에요. 여기서 hang은 명사로 ‘요령, 감’을 뜻해요."
+  },
+  {
+    "id": 125,
+    "category": "일상 회화",
+    "ko": "곧 감을 잡을 거야.",
+    "en": "You'll get the hang of it soon.",
+    "situation": "처음이라 어려워하는 사람을 격려해요.",
+    "alternative": "You'll get the hang of it.",
+    "note": "You'll은 You will의 줄임말이에요. 연습하다 보면 요령이 생길 거라는 뜻이에요."
+  },
+  {
+    "id": 126,
+    "category": "일상 회화",
+    "ko": "결국 다 말투에 달렸어.",
+    "en": "It all comes down to your tone.",
+    "situation": "같은 말도 말투에 따라 다르게 들려요.",
+    "alternative": "It's all about how you say it.",
+    "note": "말투 자체를 가리킬 땐 It all comes down to the tone. 영국식으로는 It's all down to the tone.이라고도 해요."
   }
 ]
