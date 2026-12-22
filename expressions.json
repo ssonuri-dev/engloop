@@ -1713,5 +1713,50 @@
     "situation": "당황해서 이성적으로 생각하기 어려워하는 사람에게 단호하게 말해요.",
     "alternative": "Get a grip on yourself.",
     "note": "위로보다는 핀잔처럼 들릴 수 있어요. 부드럽게 진정시키려면 Take a deep breath. 내가 정신을 차려야 할 때는 I need to get a grip.이라고 해요."
+  },
+  {
+    "id": 224,
+    "category": "육아 영어",
+    "ko": "난 매일 아이한테 치우라고 해.",
+    "en": "I tell her to clean up every day.",
+    "situation": "아이가 놀고 난 뒤에 매일 해 주는 말을 친구에게 얘기해요.",
+    "alternative": "Every day, I tell her to clean up.",
+    "note": "tell + 사람 + to + 동사원형은 ‘누구에게 ~하라고 말하다’예요. 매일 말한다는 점을 강조하려면 Every day를 문장 맨 앞에 둘 수 있어요."
+  },
+  {
+    "id": 225,
+    "category": "육아 영어",
+    "ko": "난 매일 아이한테 자기가 어지른 건 스스로 치우라고 해.",
+    "en": "I tell her to clean up after herself every day.",
+    "situation": "아이가 놀고 난 자리를 직접 정리하는 습관을 들이도록 가르치고 있어요.",
+    "alternative": "I tell her to pick up after herself every day.",
+    "note": "clean up after oneself는 자기가 어지른 것을 직접 치운다는 뜻이에요. 아이에게 직접 말할 땐 Please clean up after yourself.라고 해요."
+  },
+  {
+    "id": 226,
+    "category": "육아 영어",
+    "ko": "진짜 하루도 빠짐없이 아이한테 치우라고 말해야 해.",
+    "en": "I have to tell her to clean up every single day.",
+    "situation": "매번 같은 말을 해야 해서 조금 지친 마음을 털어놔요.",
+    "alternative": "I have to remind her to clean up every single day.",
+    "note": "I tell her는 평소에 하는 일을 말하고, I have to tell her는 꼭 말을 해 줘야 한다는 느낌이에요. every single day는 ‘하루도 빠짐없이’를 강조해요."
+  },
+  {
+    "id": 227,
+    "category": "육아 영어",
+    "ko": "아이한테 장난감을 제자리에 두라고 해.",
+    "en": "I tell her to put her toys away.",
+    "situation": "놀이가 끝나면 장난감을 정리함에 넣도록 얘기해요.",
+    "alternative": "I tell her to put away her toys.",
+    "note": "put away는 쓰던 물건을 제자리에 넣어 두는 거예요. 대명사를 쓰면 I tell her to put them away.처럼 them이 가운데에 와요."
+  },
+  {
+    "id": 228,
+    "category": "육아 영어",
+    "ko": "아이한테 어지르지 말라고 해.",
+    "en": "I tell her not to make a mess.",
+    "situation": "놀이를 시작하기 전에 아이에게 하는 당부를 친구에게 설명해요.",
+    "alternative": "I tell her, “Don’t make a mess.”",
+    "note": "tell + 사람 + not to + 동사원형은 ‘~하지 말라고 말하다’예요. 정리하라는 말은 tell her to clean up, 어지르지 말라는 말은 tell her not to make a mess예요."
   }
 ]
