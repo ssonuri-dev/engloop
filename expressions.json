@@ -313,8 +313,8 @@
     "category": "일상 회화",
     "ko": "내 취향엔 좀 안 맞아.",
     "en": "It's not really to my taste.",
-    "situation": "음식이나 디자인이 내 취향과 다를 때 부드럽게 말해요. 예: “The design is nice, but it's not really to my taste.”",
-    "note": "to my taste의 to는 전치사이고 뒤에 명사구 my taste가 와요. I want to taste it.의 to는 뒤에 동사원형 taste가 오는 부정사 표시예요. 음식에 대해선 ‘내 입맛에는 좀 안 맞아’로도 옮길 수 있어요."
+    "situation": "친구가 보여 준 디자인을 보고 내 취향과 다르다는 말을 부드럽게 건네요.",
+    "note": "예문 · “The design is nice, but it’s not really to my taste.” to my taste의 to는 전치사이고 뒤에 명사구 my taste가 와요. I want to taste it.의 to는 뒤에 동사원형 taste가 오는 부정사 표시예요. 음식에 대해선 ‘내 입맛에는 좀 안 맞아’로도 옮길 수 있어요."
   },
   {
     "id": 50,
@@ -1476,9 +1476,9 @@
     "category": "일상 회화",
     "ko": "나도 겪어 봤어.",
     "en": "Been there.",
-    "situation": "친구가 겪은 일에 공감할 때 써요. 예: “I locked myself out again.” “Been there.”",
+    "situation": "친구가 또 열쇠를 집 안에 두고 문을 잠갔다고 해서 공감해 줘요.",
     "alternative": "I've been there.",
-    "note": "I've been there.를 짧게 한 말이에요. 문맥에 따라 실제로 ‘거기 가 봤어’일 수도 있어요."
+    "note": "예문 · “I locked myself out again.” — “Been there.” I've been there.를 짧게 한 말이에요. 문맥에 따라 실제로 ‘거기 가 봤어’일 수도 있어요."
   },
   {
     "id": 198,
@@ -1665,9 +1665,9 @@
     "category": "일상 회화",
     "ko": "더 말 안 해도 알겠어.",
     "en": "Enough said.",
-    "situation": "“They have free tacos.” “Enough said. I'm in.”처럼 설명을 더 듣지 않아도 충분히 납득했을 때 말해요.",
+    "situation": "무료로 타코를 준다는 말 한마디에 바로 가기로 했어요.",
     "alternative": "Say no more.",
-    "note": "이미 충분히 설명되었다는 뜻이에요. 기꺼이 동의할 때도, 그만 이야기하라는 뜻으로도 쓸 수 있어요."
+    "note": "예문 · “They have free tacos.” — “Enough said. I’m in.” 이미 충분히 설명되었다는 뜻이에요. 기꺼이 동의할 때도, 그만 이야기하라는 뜻으로도 쓸 수 있어요."
   },
   {
     "id": 219,
