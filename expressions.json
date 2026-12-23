@@ -1776,5 +1776,59 @@
     "situation": "친구가 “Sorry I’m late!”라며 늦어서 미안하다고 해요.",
     "alternative": "Don’t worry about it.",
     "note": "상대가 미안해할 때 마음을 편하게 해 주는 말이에요. “Thanks for the ride!”처럼 고맙다는 말에 답하면 ‘뭘, 별거 아니야’라는 뜻이에요."
+  },
+  {
+    "id": 231,
+    "category": "일상 회화",
+    "ko": "절대 안 돼.",
+    "en": "Not a chance.",
+    "situation": "친구가 “Can I borrow your new car?”라며 새 차를 빌려 달라고 해요.",
+    "alternative": "No way.",
+    "note": "단호하게 거절하는 말이에요. “Do you think we’ll win?”에 답하면 ‘이길 가능성은 전혀 없어’라는 뜻이에요."
+  },
+  {
+    "id": 232,
+    "category": "일상 회화",
+    "ko": "가끔 그래.",
+    "en": "Occasionally.",
+    "situation": "친구가 “Do you ever work from home?”이라며 재택근무를 하기도 하는지 물어요.",
+    "alternative": "Every now and then.",
+    "note": "자주 하지는 않지만 이따금 한다는 뜻이에요. 문장으로는 “I occasionally work from home.”이라고 해요."
+  },
+  {
+    "id": 233,
+    "category": "일상 회화",
+    "ko": "거의 다 했어.",
+    "en": "Pretty much.",
+    "situation": "동료가 “Are you done with the report?”라며 보고서를 다 썼는지 물어요.",
+    "alternative": "Just about.",
+    "note": "거의 끝났을 때 쓰는 짧은 대답이에요. “So you two agree?”에 답하면 ‘응, 대체로 그래’라는 뜻이에요."
+  },
+  {
+    "id": 234,
+    "category": "일상 회화",
+    "ko": "한 번만, 응?",
+    "en": "Pretty please.",
+    "situation": "아이가 잠들기 전에 “Can we read one more book? Pretty please?”라며 조르네요.",
+    "alternative": "Please, please, please?",
+    "note": "부탁을 꼭 들어 달라고 애교 섞어 조르는 말이에요. 어른끼리도 친한 사이에서 장난스럽게 써요."
+  },
+  {
+    "id": 235,
+    "category": "일상 회화",
+    "ko": "비가 오나 눈이 오나.",
+    "en": "Rain or shine.",
+    "situation": "친구가 “Do you really go for a walk every morning?”이라며 매일 아침 산책하는지 물어요.",
+    "alternative": "No matter the weather.",
+    "note": "날씨와 상관없이 꼭 한다는 뜻이에요. “I walk every morning, rain or shine.”처럼 문장 끝에 붙여도 자연스러워요."
+  },
+  {
+    "id": 236,
+    "category": "일상 회화",
+    "ko": "내 말 똑똑히 들어.",
+    "en": "Read my lips.",
+    "situation": "이미 거절했는데도 친구가 번지 점프를 같이 하자고 계속 졸라요.",
+    "alternative": "Let me make this clear.",
+    "note": "“Read my lips. I’m not doing it.”처럼 결심을 강하게 강조해요. 말투에 따라 상대를 무시하는 것처럼 들릴 수 있어요."
   }
 ]
