@@ -1875,5 +1875,50 @@
     "situation": "아픈 동안 친구가 “How are you holding up?”이라고 안부를 물어요.",
     "alternative": "I’m getting by.",
     "note": "힘들어도 어떻게든 견디고 있다는 뜻이에요. “I’m hanging in there. Thanks for asking.”처럼 고마움을 덧붙여도 자연스러워요."
+  },
+  {
+    "id": 242,
+    "category": "일상 회화",
+    "ko": "아직 감기가 다 안 나았어.",
+    "en": "I'm still getting over this bug.",
+    "situation": "출근했는데 동료가 아직도 기침이 나냐고 물어요.",
+    "alternative": "I’m still getting over this cold.",
+    "note": "bug는 감기나 장염처럼 흔히 옮는 병을 두루 가리켜요. still getting over는 아직 회복 중이라는 뜻이에요."
+  },
+  {
+    "id": 243,
+    "category": "일상 회화",
+    "ko": "이제 좀 나아지고 있어.",
+    "en": "I'm on the mend.",
+    "situation": "친구가 “How are you feeling today?”라고 물어요.",
+    "alternative": "I’m getting better.",
+    "note": "병이나 부상에서 회복 중일 때 써요. “I’m on the mend, but I still have a cough.”처럼 남은 증상을 덧붙여도 좋아요."
+  },
+  {
+    "id": 244,
+    "category": "일상 회화",
+    "ko": "조금씩 기운을 차리고 일상으로 돌아가고 있어.",
+    "en": "I'm slowly getting back on my feet.",
+    "situation": "며칠 앓아누웠다가 가벼운 집안일도 할 수 있게 됐어요.",
+    "alternative": "I’m slowly getting my strength back.",
+    "note": "다시 기운을 차려 평소처럼 생활하게 된다는 뜻이에요. 경제적 어려움에서 일어설 때도 써요."
+  },
+  {
+    "id": 245,
+    "category": "일상 회화",
+    "ko": "조금씩 입맛이 돌아오고 있어.",
+    "en": "I'm slowly regaining my appetite.",
+    "situation": "아플 때는 거의 못 먹었는데 오늘은 아침을 챙겨 먹었어요.",
+    "alternative": "My appetite’s slowly coming back.",
+    "note": "regain은 잃었던 것을 되찾는다는 뜻이에요. 편하게 “I’m starting to feel hungry again.”이라고도 해요."
+  },
+  {
+    "id": 246,
+    "category": "일상 회화",
+    "ko": "드디어 다시 평소처럼 일할 수 있게 됐어.",
+    "en": "I'm finally up and running again.",
+    "situation": "며칠 쉬고 나서 밀린 업무를 다시 처리할 수 있다고 동료에게 말해요.",
+    "alternative": "I’m finally back in action.",
+    "note": "주로 기계나 시스템이 정상적으로 작동할 때 써요. 사람에게 쓰면 다시 활동할 수 있다는 경쾌한 느낌이에요. 컨디션이 돌아왔다는 말은 “I’m finally feeling like myself again.”이 자연스러워요."
   }
 ]
