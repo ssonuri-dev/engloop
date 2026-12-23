@@ -1830,5 +1830,50 @@
     "situation": "이미 거절했는데도 친구가 번지 점프를 같이 하자고 계속 졸라요.",
     "alternative": "Let me make this clear.",
     "note": "“Read my lips. I’m not doing it.”처럼 결심을 강하게 강조해요. 말투에 따라 상대를 무시하는 것처럼 들릴 수 있어요."
+  },
+  {
+    "id": 237,
+    "category": "일상 회화",
+    "ko": "요즘 많이 힘들 텐데, 좀 어때?",
+    "en": "How are you holding up?",
+    "situation": "며칠째 몸이 아파 잠도 잘 못 잔 친구에게 안부를 물어요.",
+    "alternative": "How are you managing?",
+    "note": "상대가 힘든 상황을 어떻게 견디고 있는지 걱정하며 묻는 말이에요. “I’m hanging in there.”라고 답할 수 있어요."
+  },
+  {
+    "id": 238,
+    "category": "일상 회화",
+    "ko": "혹시 속이 조금이라도 메스꺼워?",
+    "en": "Are you feeling nauseous at all?",
+    "situation": "차를 타고 가다가 얼굴이 창백해진 아이에게 물어요.",
+    "alternative": "Do you feel sick to your stomach at all?",
+    "note": "nauseous는 토할 것처럼 속이 울렁거리는 느낌이에요. 여기서 at all은 ‘조금이라도’라는 뜻이에요."
+  },
+  {
+    "id": 239,
+    "category": "일상 회화",
+    "ko": "혹시 열이 좀 나는 것 같아?",
+    "en": "Are you feeling feverish at all?",
+    "situation": "몸이 으슬으슬하다는 가족에게 열감도 있는지 물어요.",
+    "alternative": "Do you feel like you have a fever?",
+    "note": "feel feverish는 열이 나는 듯한 느낌을 말해요. 아직 체온을 재지 않았을 때도 쓸 수 있어요."
+  },
+  {
+    "id": 240,
+    "category": "일상 회화",
+    "ko": "얼른 나아. 푹 쉬어.",
+    "en": "Feel better soon. Rest up.",
+    "situation": "감기로 오늘 약속에 못 온다는 친구에게 문자를 보내요.",
+    "alternative": "Hope you feel better soon. Get plenty of rest.",
+    "note": "Rest up은 기운을 되찾을 수 있도록 푹 쉬라는 다정한 말이에요."
+  },
+  {
+    "id": 241,
+    "category": "일상 회화",
+    "ko": "힘들긴 한데 그럭저럭 버티고 있어.",
+    "en": "I'm hanging in there.",
+    "situation": "아픈 동안 친구가 “How are you holding up?”이라고 안부를 물어요.",
+    "alternative": "I’m getting by.",
+    "note": "힘들어도 어떻게든 견디고 있다는 뜻이에요. “I’m hanging in there. Thanks for asking.”처럼 고마움을 덧붙여도 자연스러워요."
   }
 ]
