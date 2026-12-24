@@ -1938,5 +1938,14 @@
     "situation": "아이가 “Mom, is it time to go to taekwondo yet?”이라고 물어요. 집에서 출발하려면 두 시간 더 있어야 해요.",
     "alternative": "Not yet. We’ve got two more hours.",
     "note": "Not yet은 ‘아직 아니야’라는 뜻이에요. 출발 시간까지 두 시간 남았다고 분명히 말하려면 “We still have two hours before we need to leave.”라고 해요."
+  },
+  {
+    "id": 249,
+    "category": "육아 영어",
+    "ko": "우리 아직 두 시간 더 남았어.",
+    "en": "We've got two more hours.",
+    "situation": "아이가 태권도장에 가기 전까지 얼마나 더 놀 수 있냐고 물어요.",
+    "alternative": "We have two more hours.",
+    "note": "We’ve got은 We have와 같은 뜻으로 대화에서 자주 써요. “We’ve got two more hours before we leave.”라고 하면 출발하기까지 두 시간 더 남았다는 뜻이에요."
   }
 ]
