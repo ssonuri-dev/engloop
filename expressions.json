@@ -1965,5 +1965,14 @@
     "situation": "아이에게 나눠 준 간식이 하나도 안 보여서 전부 먹었는지 물어요.",
     "alternative": "Did you eat all of it?",
     "note": "여기서 all은 음식의 양을 가리켜요. “Did you eat all your carrots?”는 ‘당근 다 먹었어?’라는 뜻이에요."
+  },
+  {
+    "id": 252,
+    "category": "육아 영어",
+    "ko": "할 수 있겠어?",
+    "en": "Do you think you can do it?",
+    "situation": "아이가 어려운 퍼즐을 해 보겠다고 해서 스스로 해낼 수 있을 것 같은지 물어요.",
+    "alternative": "Think you can do it?",
+    "note": "편하게 말할 때는 Do you를 생략해도 자연스러워요. 혼자 할 수 있겠냐고 물을 때는 “Do you think you can do it on your own?”이라고 해요."
   }
 ]
